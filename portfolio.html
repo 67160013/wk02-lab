@@ -1,25 +1,133 @@
-<!DOCTYPE html> 
-<html lang="th"> 
-  <head> 
-    <meta charset="UTF-8" /> 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
-    <title>My Portfolio</title> 
-  </head> 
-  <body> 
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+</head>
+
+<body>
+
     <!-- TODO: สร้าง header --> 
- 
+    <header>
+        <div style="text-align: center;">
+            <h1>My Portfolio</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#PROFILE">ประวัติส่วนตัว</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">ติดต่อ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
     <!-- TODO: สร้าง main ที่มี --> 
-    <!-- 1. About section --> 
-    <!--    - หัวข้อ --> 
-    <!--    - รูปภาพตัวเอง <img> --> 
-    <!--    - ข้อมูลประกอบ --> 
- 
-    <!-- 2. Portfolio section --> 
-    <!--    - List of projects ใช้ <figure> และ <figcaption> --> 
- 
-    <!-- 3. Contact section --> 
-    <!--    - Contact form --> 
- 
-    <!-- TODO: สร้าง footer --> 
-  </body> 
+    <main>
+        <!-- 1. About section --> 
+        <section id="PROFILE">
+            <article>
+                <div style="text-align: center;">
+                    <img src="profile.jpg" alt="My Profile Photo" width="200">
+                </div>
+
+                <h2>PROFILE</h2>
+                <p>
+                    ชื่อ : นางสาวธันย์ชนก บุรีวัน <br>
+                    ชื่อเล่น : โมโม่ <br>
+                    อายุ : 18 ปี <br>
+                    วันเกิด : 14/03/48 <br>
+                    ศาสนา : พุทธ <br>
+                    สัญชาติ : ไทย <br>
+                </p>
+            </article>
+
+            <article>
+                <h2>EDUCATION</h2>
+                <p>
+                    มหาวิทยาลัยบูรพา คณะวิทยาการสารสนเทศ  
+                    สาขาเทคโนโลยีสารสนเทศเพื่ออุตสาหกรรมดิจิทัล
+                </p>
+            </article>
+        </section>
+
+
+        <br>
+
+        <!-- 2. Portfolio section --> 
+        <section id="projects">
+            <h2>PROJECTS</h2>
+
+            <figure>
+                <img src="project1.png" width="450">
+                <figcaption>
+                    โปรเจกต์ที่ 1 : โปรเจกต์นี้เป็นการนำเสนอเกี่ยวกับ
+                    โครงสร้างข้อมูล (Data Structures) และ อัลกอริทึม (Algorithms)ที่ระบบของ Pinterest ใช้ในการทำงานเบื้องหลัง เพื่อให้แพลตฟอร์มสามารถค้นหา แสดงผล และแนะนำคอนเทนต์ได้อย่างรวดเร็วและมีประสิทธิภาพ
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="project2.png" width="450">
+                <figcaption>
+                    โปรเจกต์ที่ 2 : โปรเจกต์ระบบลงทะเบียนฟุตบอล โปรเจกต์นี้นำเสนอการใช้โครงสร้างข้อมูลแบบเชื่อมโยงระหว่าง  
+                    การแข่งขัน (Match) ผู้ตัดสิน (Referee) และความสัมพันธ์ของทั้งสอง (MatchReferee) พร้อมด้วยอัลกอริทึมสำหรับเพิ่ม แสดง แก้ไข และลบข้อมูล เพื่อให้ระบบสามารถจัดการข้อมูลที่มีความสัมพันธ์ซับซ้อนได้อย่างมีประสิทธิภาพ
+                </figcaption>
+            </figure>
+        </section>
+
+
+        <!-- 3. Contact section --> 
+        <section id="contact">
+            <h2>CONTACT</h2>
+
+            <form action="/portfolio.html" method="POST">
+
+                <fieldset>
+                    <legend>ข้อมูลติดต่อ</legend>
+
+                    <label for="fname">ชื่อจริง:</label>
+                    <input type="text" id="fname" name="firstname" required />
+
+                    <label for="lname">นามสกุล:</label>
+                    <input type="text" id="lname" name="lastname" required />
+                    <br>
+
+                    <label for="email">อีเมล:</label>
+                    <input type="email" id="email" name="email" required />
+                </fieldset>
+
+                <fieldset>
+                    <legend>ข้อมูลเพิ่มเติม</legend>
+
+                    <textarea id="message" name="message" rows="5" cols="55"></textarea>
+                    <br>
+
+                    <input type="checkbox" id="agree" name="agree" required />
+                    <label for="agree">ฉันยอมรับเงื่อนไข</label>
+                </fieldset>
+
+                <button type="submit">ส่งข้อมูล</button>
+                <button type="reset">ยกเลิก</button>
+
+            </form>
+        </section>
+
+    </main>
+
+
+    <!-- TODO: สร้าง footer -->
+    <footer>
+        <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+        <nav>
+            <ul>
+                <li><a href="#PROFILE">ประวัติส่วนตัว</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">ติดต่อ</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
 </html>
